@@ -650,6 +650,11 @@ header {
   box-shadow: 0 0 0 4px rgba(131, 151, 136, 0.2);
   transform: translateY(-2px);
 }
+.contact__input::placeholder,
+.contact__textArea::placeholder {
+  color: #8a8f88;
+  opacity: 0.85;
+}
 .contact__textArea { resize: vertical; min-height: 150px; }
 .contact__btn {
   align-self: flex-start;
@@ -675,12 +680,18 @@ header {
   background: var(--grad-click);
   opacity: 0;
   transition: var(--transition);
+  z-index: 0;
+}
+.contact__btn {
+  z-index: 1;
+  position: relative;
 }
 .contact__btn:hover {
   transform: translateY(-4px);
   box-shadow: 0 18px 35px rgba(115, 135, 123, 0.4);
+  background: var(--grad-click);
 }
-.contact__btn:hover::before { opacity: 1; }
+.contact__btn:hover::before { opacity: 0; }
 .contact__btn:active { transform: translateY(0) scale(0.97); }
 .form__status {
   font-size: 1.35rem;
@@ -738,6 +749,7 @@ header {
   border-radius: var(--radius-sm);
   position: relative;
   overflow: hidden;
+  z-index: 1;
 }
 .navFixed__link::before {
   content: "";
@@ -748,8 +760,7 @@ header {
   transition: var(--transition);
   z-index: 0;
 }
-.navFixed__link > span { position: relative; z-index: 1; }
-.navFixed__link:hover::before { opacity: 1; }
+.navFixed__link:hover::before { opacity: 0; }
 .navFixed__link:hover {
   background: var(--c-petal);
   color: var(--c-olive);
