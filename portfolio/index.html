@@ -1,25 +1,24 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Jiya Chauhan </title>
+    <meta name="description" content="Jiya Chauhan - IT student, developer, designer & 3D artist portfolio">
     <link rel="preconnect" href="https://fonts.gstatic.com">
-    <link href="https://fonts.googleapis.com/css2?family=Raleway:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Raleway:wght@300;400;500;600;700&family=Special+Elite&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="css/style.css">
-    <title>Document</title>
+    <link rel="icon" type="image/png" href="IMG/favicon/favicon.png">
+    <title>Jiya Chauhan | Portfolio</title>
 </head>
-
 <body>
     <main class="wrapper">
         <div class="cover">
-            <div class="burger">
+            <div class="burger" id="burger">
                 <div class="burger__barOne"></div>
                 <div class="burger__barTwo"></div>
                 <div class="burger__barThree"></div>
             </div>
-            <div class="coverNavigation">
+            <div class="coverNavigation" id="coverNavigation">
                 <nav>
                     <ul>
                         <li><a class="navDesktop__link" href="#aboutMe">About</a></li>
@@ -33,82 +32,97 @@
                 <img src="IMG/logo.png" alt="logo">
                 <p class="cover__author">Jiya Chauhan</p>
             </div>
-
         </div>
-        <header>
-            <aside class="aboutMe" id="aboutMe">
+        <header id="aboutMe">
+            <aside class="aboutMe">
                 <div class="aboutMe__introduction">
-                    <h1>Hello, World!</h1>
-                    <p>I'm Jiya Chauhan. <br> A first year student of IT. <br> Currently, I'm mainly focused on learning new technologies and improving my skills on a daily
-                    basis.</p>
+                    <h1>Hello, World! <span class="emoji">👋</span></h1>
+                    <p>I'm <strong>Jiya Chauhan</strong>. A first year IT student focused on learning new technologies, building projects, and improving my skills every day.</p>
+                    <div class="aboutMe__tags">
+                        <span class="tag">HTML & CSS</span>
+                        <span class="tag">JavaScript</span>
+                        <span class="tag">React</span>
+                        <span class="tag">Figma / UI-UX</span>
+                        <span class="tag">Blender 3D</span>
+                    </div>
                 </div>
             </aside>
         </header>
-        <aside class="skill" id=skill>
-            <h1>Skills</h1>
+        <aside class="skill" id="skill">
+            <h1 class="section__title">Skills</h1>
             <div class="skill__wrapper">
                 <div class="skill__firstLine">
-                    <p class="skill__"> Since the beggining I was familiar with HTML & CSS3 as well as basics of Java Script. <br> Right know I'm mostly focused on developing that knowledge and combining it together with learning React. <br> I have made projects using multiple languages. At the moment, I'm trying to explore competitive coding. 
-                        
+                    <p class="skill__text">
+                        Since the beginning I was familiar with HTML & CSS3 as well as basics of JavaScript. Right now I'm mostly focused on developing that knowledge and combining it with learning React. I've built projects using multiple languages and I'm currently exploring competitive coding.
                     </p>
                 </div>
                 <div class="skill__secondLine">
-                    <p class="skill__">When not in coding, you can find me taking pictures and videos with no purpose on sight.<br>
-                        I also edit sometimes and enjoy the entire process of telling a story with my work. </p>
-                    <p class="skill___outdoor">Recently, I got interested in UI/UX design and learned figma. I am also learning 3D art using blender. </p>
+                    <p class="skill__text">
+                        When not coding, you can find me taking photos and videos. I also enjoy editing and the entire process of telling a story through my work.
+                    </p>
+                    <p class="skill__text skill__text--highlight">
+                        Recently, I got interested in UI/UX design and learned Figma. I am also learning 3D art using Blender.
+                    </p>
                 </div>
             </div>
         </aside>
         <section class="work" id="work">
-            <h1 class="work__title">Projects</h1>
+            <h1 class="section__title">Projects</h1>
             <div class="work__image"></div>
             <div class="work__txtSection">
-                <p class="work__text">
-                    <a href="https://github.com/Jiya76"><img class="asideNav__icon" src="IMG/3.png" alt="-"></a>
-                </p>
-
+                <div class="projects__grid">
+                    <article class="project__card">
+                        <div class="project__card__thumb">
+                            <img src="IMG/3.png" alt="Project thumbnail">
+                        </div>
+                        <div class="project__card__body">
+                            <h3 class="project__card__title">GitHub Profile</h3>
+                            <p class="project__card__desc">Explore my repositories and open source contributions on GitHub.</p>
+                            <a href="https://github.com/Jiya76" class="project__card__link" target="_blank" rel="noopener">View on GitHub <span>→</span></a>
+                        </div>
+                    </article>
                 </div>
+                <p class="work__note">More projects coming soon as I continue building and learning.</p>
             </div>
+        </section>
         <section class="contact" id="contact">
-            <h1 class="contact__title">Contact</h1>
-            <div class="contact__main"><aside class="contact__aside">
+            <h1 class="section__title">Contact</h1>
+            <div class="contact__main">
+                <aside class="contact__aside">
                     <div class="contact__asideNav">
-                        <a href="mailto:jiyachauhan758@gmail.com"><img class="asideNav__icon" src="IMG/1.png" alt="-"></a>
-                        <a href="https://www.instagram.com/jiyayyaa/"><img class="asideNav__icon" src="IMG/2.png" alt="-"></a>
-                        <a href="https://github.com/Jiya76"><img class="asideNav__icon" src="IMG/3.png" alt="-"></a>
-                        <a href="https://twitter.com/jiyayyy"><img class="asideNav__icon" src="IMG/4.png" alt="-"></a>
-                        <a href="https://www.linkedin.com/in/jiya-chauhan-b1788b1a7/"><img class="asideNav__icon" src="IMG/5.png" alt="-"></a>
+                        <a href="mailto:jiyachauhan758@gmail.com"><img class="asideNav__icon" src="IMG/1.png" alt="Email"></a>
+                        <a href="https://www.instagram.com/jiyayyaa/"><img class="asideNav__icon" src="IMG/2.png" alt="Instagram"></a>
+                        <a href="https://github.com/Jiya76"><img class="asideNav__icon" src="IMG/3.png" alt="GitHub"></a>
+                        <a href="https://twitter.com/jiyayyy"><img class="asideNav__icon" src="IMG/4.png" alt="Twitter"></a>
+                        <a href="https://www.linkedin.com/in/jiya-chauhan-b1788b1a7/"><img class="asideNav__icon" src="IMG/5.png" alt="LinkedIn"></a>
                     </div>
-                    <p>You can find me using the social media handles but e-mail is most preferred :)</p>
-                    <form class="contact__form" id="contact-form" action="https://formspree.io/f/mjvjalnj" method="POST">
-                            <label class="contact__label" for="name">Your Name</label>
-                            <input type="text" name="user_name" class="contact__input contact__name" />
-    
-                            <label class="contact__label" for="email">E-mail</label>
-                            <input type="text" name="user_email" class="contact__input contact__mail" />
-    
-                            <label class="contact__label" for="message">How can I help You?</label>
-                            <textarea class="contact__textArea" name="message" id="" cols="30" rows="10"></textarea>
-    
-                            <button class="contact__btn" id="send">SEND</button>
-                    </form>
-                
+                    <p class="contact__asideText">You can find me using the social media handles below, but e-mail is most preferred :)</p>
+                </aside>
+                <form class="contact__form" id="contact-form" action="https://formspree.io/f/mjvjalnj" method="POST">
+                    <label class="contact__label" for="name">Your Name</label>
+                    <input type="text" name="user_name" class="contact__input contact__name" id="name" placeholder="Enter your name" required />
+                    <label class="contact__label" for="email">E-mail</label>
+                    <input type="email" name="user_email" class="contact__input contact__mail" id="email" placeholder="you@example.com" required />
+                    <label class="contact__label" for="message">How can I help You?</label>
+                    <textarea class="contact__textArea" name="message" id="message" cols="30" rows="6" placeholder="Tell me about your project..." required></textarea>
+                    <button class="contact__btn" id="send" type="submit">Send Message</button>
+                    <p class="form__status" id="form-status"></p>
+                </form>
+            </div>
         </section>
     </main>
-    <!-- FIXED ELEMENTS -->
-    <nav class="navFixed">
+    <nav class="navFixed" id="navFixed">
         <ul class="navFixed__ul">
             <li class="navFixed__item"><a class="navFixed__link" href="#aboutMe">About</a></li>
             <li class="navFixed__item"><a class="navFixed__link" href="#skill">Skills</a></li>
             <li class="navFixed__item"><a class="navFixed__link" href="#work">Projects</a></li>
-            <li class="navFixed__item"><a class="navFixed__link" href="#contact">Contact </a></li>
+            <li class="navFixed__item"><a class="navFixed__link" href="#contact">Contact</a></li>
         </ul>
-        <div class="navFixed__close">
+        <div class="navFixed__close" id="navFixedClose">
             <div class="navFixed__closeBarOne"></div>
             <div class="navFixed__closeBarTwo"></div>
         </div>
     </nav>
     <script src="script.js"></script>
 </body>
-
 </html>
