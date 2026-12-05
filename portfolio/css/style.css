@@ -406,7 +406,7 @@ header {
   background: var(--c-surface);
   color: var(--c-black);
 }
-.skill__text:hover::before { opacity: 1; }
+.skill__text:hover::before { opacity: 0; }
 .skill__text:active {
   transform: scale(0.96);
   background: var(--grad-click);
