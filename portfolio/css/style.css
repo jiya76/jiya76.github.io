@@ -104,12 +104,13 @@ body {
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
-  background-attachment: fixed;
+  background-color: var(--c-petal);
   display: flex;
   align-items: center;
   justify-content: center;
   text-align: center;
   overflow: hidden;
+  width: 100%;
 }
 .cover::before {
   content: "";
@@ -334,6 +335,7 @@ header {
   transform: scale(1.08);
   box-shadow: 0 8px 20px rgba(10, 10, 10, 0.25);
   background: var(--c-black);
+  color: var(--c-surface);
 }
 @media (max-width: 768px) {
   header { padding: 50px 16px; }
