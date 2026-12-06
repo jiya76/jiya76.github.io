@@ -110,7 +110,8 @@ body {
   justify-content: center;
   text-align: center;
   overflow: hidden;
-  width: 100%;
+  width: 100vw;
+  margin-left: calc(-50vw + 50%);
 }
 .cover::before {
   content: "";
