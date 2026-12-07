@@ -160,16 +160,8 @@ body {
   font-size: 2.6rem;
   letter-spacing: 4px;
   color: var(--c-surface);
-  text-shadow: 0 2px 12px rgba(0,0,0,0.45);
-  background: var(--grad-text);
-  -webkit-background-clip: text;
-  background-clip: text;
-  -webkit-text-fill-color: transparent;
-  animation: gradientText 6s ease infinite;
-}
-@keyframes gradientText {
-  0%, 100% { background-position: 0% 50%; }
-  50% { background-position: 100% 50%; }
+  text-shadow: 0 2px 16px rgba(0, 0, 0, 0.8);
+  font-weight: 400;
 }
 @media (min-width: 400px) { .cover .cover__author { font-size: 3.2rem; } }
 
